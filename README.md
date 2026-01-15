@@ -1,7 +1,7 @@
 # UART (Universal Asynchronous Receiver Transmitter)
 
 This repository contains a **simple and complete Verilog implementation of a UART transmitter (TX) and receiver (RX)**, along with self-checking testbenches and simulation results.
-The design is implemented and verified using **Intel Quartus Prime Lite** and **ModelSim**.
+The design is implemented and verified using **EDA Playground**.
 
 The UART supports **8-bit data transmission**, **1 start bit**, **1 stop bit**, **no parity**, and operates using a **50 MHz system clock**.
 
@@ -156,8 +156,7 @@ The simulation log confirms successful operation:
 
 ## Tools Used
 
-* **Intel Quartus Prime Lite**
-* **ModelSim**
+* **EDA Playground**
 
 ---
 
